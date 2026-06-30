@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="20" x2="1240" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="1090" cy="120" r="180" fill="#38BDF8" fill-opacity="0.12"/>
+  <circle cx="220" cy="560" r="210" fill="#22C55E" fill-opacity="0.08"/>
+  <rect x="56" y="56" width="1168" height="528" rx="32" fill="#0F172A" stroke="#334155"/>
+  <rect x="96" y="96" width="186" height="34" rx="17" fill="#0C4A6E" fill-opacity="0.35" stroke="#38BDF8"/>
+  <text x="118" y="119" fill="#BAE6FD" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Portfolio project</text>
+  <text x="96" y="184" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700">Asset QR Tracker</text>
+  <text x="96" y="226" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="24">Inventario tecnico, etiquetas QR e manutencao preventiva</text>
+  <rect x="96" y="276" width="304" height="220" rx="28" fill="#111827" stroke="#334155"/>
+  <rect x="142" y="322" width="212" height="128" rx="16" fill="#F8FAFC"/>
+  <rect x="160" y="340" width="42" height="42" fill="#0F172A"/>
+  <rect x="218" y="340" width="24" height="24" fill="#0F172A"/>
+  <rect x="256" y="340" width="28" height="28" fill="#0F172A"/>
+  <rect x="300" y="340" width="36" height="36" fill="#0F172A"/>
+  <rect x="160" y="398" width="24" height="24" fill="#0F172A"/>
+  <rect x="200" y="396" width="48" height="28" fill="#0F172A"/>
+  <rect x="266" y="392" width="18" height="18" fill="#0F172A"/>
+  <rect x="300" y="394" width="36" height="30" fill="#0F172A"/>
+  <text x="136" y="312" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="18">QR label</text>
+  <rect x="434" y="276" width="746" height="220" rx="28" fill="#111827" stroke="#334155"/>
+  <text x="468" y="320" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Tracked assets</text>
+  <rect x="468" y="352" width="678" height="44" rx="16" fill="#0F172A" stroke="#334155"/>
+  <text x="494" y="381" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="20">INT-CAM-088  |  Camera VIP 1230  |  Online</text>
+  <rect x="468" y="414" width="678" height="44" rx="16" fill="#0F172A" stroke="#334155"/>
+  <text x="494" y="443" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="20">INT-NBK-052  |  Nobreak XNB 1440  |  Maintenance</text>
+  <rect x="468" y="504" width="228" height="52" rx="20" fill="#082F49" stroke="#38BDF8"/>
+  <text x="496" y="537" fill="#BAE6FD" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">QR ready for print</text>
+  <text x="96" y="554" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="22">Useful for infrastructure, support and hardware-centered portfolios.</text>
+</svg>

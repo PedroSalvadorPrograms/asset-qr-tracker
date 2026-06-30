@@ -1,24 +1,41 @@
-# Inventario de Equipamentos com QR
+<p align="center">
+  <img src="./docs/thumbnail.svg" alt="Thumbnail do Asset QR Tracker" width="100%" />
+</p>
 
-Rastreamento simples de ativos com etiqueta QR, localizacao, proxima manutencao e status operacional.
+<h1 align="center">Asset QR Tracker</h1>
+
+<p align="center">
+  Inventario tecnico para rastrear equipamentos, gerar etiquetas QR e acompanhar manutencao preventiva.
+</p>
+
+<p align="center">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-15-111827?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-1d4ed8?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-Backend-0f766e?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img alt="QR Code" src="https://img.shields.io/badge/QR%20Code-Included-0369a1?style=for-the-badge" />
+</p>
+
+## Problema que resolve
+
+Controle de ativos tecnicos normalmente vira uma mistura de planilhas, etiquetas inconsistentes e manutencao sem prioridade clara. Este projeto centraliza o inventario e gera identificacao pronta para uso.
+
+## O que o app entrega
+
+- lista de ativos com status operacional
+- geracao de QR code por equipamento
+- localizacao, serial, responsavel e proxima manutencao
+- leitura opcional do Supabase com fallback para dados de exemplo
 
 ## Stack
 
-- Next.js
+- Next.js 15
 - TypeScript
 - Supabase
-- CSS
-- qrcode
+- `qrcode`
+- CSS global customizado
 - GitHub Actions
 
-## Entregas do MVP
-
-- Lista de ativos com filtro visual por status
-- Geracao de QR code para etiqueta tecnica
-- Mapa simples de manutencao preventiva
-- Integracao opcional com Supabase
-
-## Rodar localmente
+## Como rodar
 
 ```bash
 npm install
@@ -26,28 +43,18 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Se voce nao preencher as chaves do Supabase, o app sobe com dados de demonstracao.
+Sem variaveis do Supabase, o app funciona em modo demonstracao.
 
-## Variaveis de ambiente
+## Arquivos importantes
 
-```env
-NEXT_PUBLIC_SUPABASE_URL=
-NEXT_PUBLIC_SUPABASE_ANON_KEY=
-```
+- `app/page.tsx`: inventario e cards de ativos
+- `lib/demo-data.ts`: massa inicial de equipamentos
+- `supabase/schema.sql`: schema de ativos
+- `package.json`: dependencia do gerador de QR code
 
-## Schema base
+## O que este projeto demonstra
 
-```sql
-create table if not exists assets (
-  id text primary key,
-  asset_tag text not null,
-  model text not null,
-  serial_number text not null,
-  site_name text not null,
-  status text not null check (status in ('online', 'maintenance', 'offline')),
-  next_maintenance_at date not null,
-  owner text not null,
-  created_at timestamptz not null default now()
-);
-```
-
+- proximidade com problemas de hardware e infraestrutura
+- organizacao de ativos e rastreabilidade
+- geracao dinamica de QR code no frontend
+- portfolio com cara de uso real em operacao tecnica
